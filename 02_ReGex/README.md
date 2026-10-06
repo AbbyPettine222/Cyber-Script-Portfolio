@@ -1,1 +1,37 @@
 Notes and scripts for ReGex Labs.
+# ReGex using CMD
+
+This lab practiced using regular expressions with Windows Command Prompt (CMD).
+
+## What I Practiced
+
+- Using `^` to find text at the start of a line
+- Using `$` to find text at the end of a line
+- Using `[ ]` to match a set of characters
+- Using grouping and alternation
+- Using `findstr` to search text files with regular expressions
+
+## Commands Used
+
+The commands in `regex.bat` were used to practice the regular expressions from the activity.
+
+The lab included searches using:
+- `animals.txt`
+- `codes.txt`
+- `jokes.txt`
+
+The batch file contains the CMD commands used during the lab.
+
+## Notes on Commands
+
+Some commands needed to be adjusted while working in CMD because CMD has limited regular expression support.
+
+For example:
+
+- `[abcd]` was changed to `^[abcd]` because the `^` specifies that the letters must be at the start of the line.
+- `[000$]` was changed to `000$` because `$` specifies the end of the line and should not be inside the character set.
+- `\d{3}` was changed to `[0-9][0-9][0-9]` because CMD's `findstr` uses different regular expression syntax.
+- The dog/cat search was changed to `\(dog\|cat\)` to use CMD's grouping and alternation syntax.
+- The `ha` search was changed to `\(ha\)+` to match repeated "ha" patterns.
+
+These changes helped the regular expressions work correctly in Windows Command Prompt.
