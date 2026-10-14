@@ -21,3 +21,5 @@ VALUES ('Projector', NULL, 'Available');
 INSERT INTO equipment (item_name, borrowed_by, status)
 VALUES ('Laptop', 'Maya', 'Borrowed');
 
+
+
