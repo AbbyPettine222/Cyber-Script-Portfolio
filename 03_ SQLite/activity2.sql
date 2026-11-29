@@ -1,27 +1,56 @@
+-- Activity 2: Login Events
+-- This activity uses SQL to review login activity
+-- and identify patterns in a database.
 
-## Activity 2: Login Events
 
-In this activity, I practiced using SQL to look at login activity in a database.
+-- --------------------------------------------------
+-- STEP 1: DISPLAY LOGIN RECORDS
+-- --------------------------------------------------
 
-### Commands I Used
+-- SELECT retrieves information from a table.
+-- The * symbol selects all columns.
+-- FROM identifies which table to use.
+-- LIMIT 5 displays only five records.
 
-- SELECT: Retrieves information from a table.
-- FROM: Identifies which table to use.
-- LIMIT: Controls how many records are displayed.
-- COUNT(*): Counts the number of records.
-- AS: Gives a result column a name.
-- GROUP BY: Organizes records into groups.
+SELECT *
+FROM login_events
+LIMIT 5;
 
-### What I Did
 
-I used the login_events table to look at login activity.
+-- --------------------------------------------------
+-- STEP 2: COUNT LOGIN EVENTS
+-- --------------------------------------------------
 
-First, I displayed five login records using LIMIT 5.
+-- COUNT(*) counts the total number of records.
+-- AS gives the result column a descriptive name.
 
-Next, I counted the total number of login events.
+SELECT COUNT(*) AS total_events
+FROM login_events;
 
-Finally, I grouped the login events by their results to see how many records were in each category.
 
-### What I Learned
+-- --------------------------------------------------
+-- STEP 3: GROUP LOGIN EVENTS BY RESULT
+-- --------------------------------------------------
 
-I learned how to use SQL to search and count login records. I also learned how GROUP BY can help organize information. This is useful in cybersecurity because it can help identify patterns in login activity.
+-- SELECT retrieves the login result.
+-- COUNT(*) counts the records in each category.
+-- GROUP BY organizes records with the same result.
+
+SELECT result, COUNT(*) AS total
+FROM login_events
+GROUP BY result;
+
+
+-- --------------------------------------------------
+-- WHAT I LEARNED
+-- --------------------------------------------------
+
+-- I learned how to use SQL to retrieve, count,
+-- and organize login records.
+--
+-- I also learned how GROUP BY can help identify
+-- patterns in login activity.
+--
+-- These commands are useful in cybersecurity because
+-- they help investigators review large amounts of data
+-- and identify potentially suspicious activity.
