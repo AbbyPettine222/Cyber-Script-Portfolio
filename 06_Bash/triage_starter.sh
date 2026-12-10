@@ -1,4 +1,3 @@
-
 #!/bin/bash
 
 # CYGR 502 - Lab 5: Bash in VS Code
