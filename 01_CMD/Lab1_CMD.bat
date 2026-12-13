@@ -1,25 +1,31 @@
 @echo off
+setlocal
 
 REM CYGR 502 - Lab 1: CMD - The Campus Club Booth
 REM This script uses Windows Command Prompt to create,
 REM organize, and manage files and folders.
-REM @echo off prevents commands from displaying as they run.
+REM Turning echo off prevents commands from displaying as they run.
 
 
 REM --------------------------------------------------
 REM STEP 1: CREATE THE WORKING FOLDER
 REM --------------------------------------------------
 
-REM Navigate to the university OneDrive Desktop.
-REM /d allows CMD to change both the drive and directory.
-REM %USERPROFILE% identifies the current user's profile folder.
-cd /d "%USERPROFILE%\OneDrive - Bridgewater State University\Desktop"
+REM Move into the folder where the script is saved.
+REM The /d option allows CMD to change the drive and folder.
+cd /d "%~dp0" || exit /b 1
 
-REM mkdir creates a new folder named cmd_lab.
-mkdir cmd_lab
+REM Create a working folder named cmd_lab.
+REM If the folder already exists, create a new one
+REM so previous lab files are not overwritten.
 
-REM cd moves into the newly created folder.
-cd cmd_lab
+set "WORKDIR=cmd_lab"
+if exist "%WORKDIR%" set "WORKDIR=cmd_lab_%RANDOM%_%RANDOM%"
+
+mkdir "%WORKDIR%" || exit /b 1
+
+REM Move into the working folder.
+cd "%WORKDIR%" || exit /b 1
 
 
 REM --------------------------------------------------
@@ -27,7 +33,7 @@ REM STEP 2: OPEN THE GENERAL HELP MENU
 REM --------------------------------------------------
 
 REM help displays available CMD commands.
-REM This helps users find commands they may need.
+REM This helps me find commands I may need.
 help
 
 
@@ -35,8 +41,8 @@ REM --------------------------------------------------
 REM STEP 3: REVIEW THE DIR COMMAND
 REM --------------------------------------------------
 
-REM /? displays instructions for a specific command.
-REM This shows how to use dir and its available options.
+REM The help option explains how to use a command.
+REM This shows me how to use dir and its different options.
 dir /?
 
 
@@ -44,11 +50,10 @@ REM --------------------------------------------------
 REM STEP 4: LIST AND RECORD FOLDER CONTENTS
 REM --------------------------------------------------
 
-REM dir lists files and folders in the current directory.
+REM dir lists files and folders in my current folder.
 dir
 
-REM The > symbol redirects the output into inventory.txt.
-REM This creates a record of the current folder contents.
+REM Save the folder contents into inventory.txt.
 dir > inventory.txt
 
 
@@ -57,10 +62,11 @@ REM STEP 5: CREATE AND UPDATE THE NOTES FILE
 REM --------------------------------------------------
 
 REM echo displays or writes text.
-REM The > symbol creates the file and writes the first line.
+REM A single greater-than symbol writes text into a file.
 echo First visitor stopped by the booth > notes.txt
 
-REM The >> symbol adds text without deleting existing content.
+REM Two greater-than symbols add text without
+REM removing information already in the file.
 echo Second visitor asked about the club >> notes.txt
 
 
@@ -71,8 +77,8 @@ REM --------------------------------------------------
 REM type displays the contents of a text file.
 type notes.txt
 
-REM The pipe sends the output to the more command.
-REM more allows users to read longer files one page at a time.
+REM The pipe sends the results to the more command.
+REM more allows me to read information one page at a time.
 type notes.txt | more
 
 
@@ -83,23 +89,23 @@ REM --------------------------------------------------
 REM Create a folder named backup.
 mkdir backup
 
-REM copy creates a duplicate of notes.txt.
-REM The original file remains in the cmd_lab folder.
-copy notes.txt backup\notes.txt
+REM copy creates a copy of notes.txt.
+REM The original file stays in the working folder.
+copy notes.txt backup\notes.txt || exit /b 1
 
 
 REM --------------------------------------------------
 REM STEP 8: MOVE AND RENAME THE BACKUP FILE
 REM --------------------------------------------------
 
-REM Create an archive folder to organize older notes.
+REM Create a folder named archive.
 mkdir archive
 
-REM move transfers the backup copy into the archive folder.
-move backup\notes.txt archive\
+REM move transfers the backup file into the archive folder.
+move backup\notes.txt archive\ || exit /b 1
 
-REM ren changes the name of the archived file.
-ren archive\notes.txt notes_day1.txt
+REM ren changes the name of the file.
+ren archive\notes.txt notes_day1.txt || exit /b 1
 
 
 REM --------------------------------------------------
@@ -107,8 +113,7 @@ REM STEP 9: SEARCH FOR A KEYWORD
 REM --------------------------------------------------
 
 REM find searches for the word visitor inside notes.txt.
-REM /i ignores differences between uppercase and lowercase.
-REM Matching lines are displayed on the screen.
+REM The /i option ignores differences in capitalization.
 find /i "visitor" notes.txt
 
 
@@ -116,13 +121,13 @@ REM --------------------------------------------------
 REM STEP 10: CLEAN UP TEMPORARY ITEMS
 REM --------------------------------------------------
 
-REM Create a temporary file named junk.tmp.
+REM Create a temporary file.
 echo temp > junk.tmp
 
-REM del removes the temporary file because it is no longer needed.
+REM del deletes the temporary file.
 del junk.tmp
 
-REM rmdir removes the backup folder after it becomes empty.
+REM rmdir removes the empty backup folder.
 rmdir backup
 
 
@@ -131,7 +136,7 @@ REM STEP 11: UPDATE THE INVENTORY
 REM --------------------------------------------------
 
 REM Run dir again to record the updated folder contents.
-REM The > symbol replaces the previous inventory listing.
+REM This replaces the previous inventory information.
 dir > inventory.txt
 
 
@@ -139,8 +144,8 @@ REM --------------------------------------------------
 REM STEP 12: ADD A FINAL REFLECTION
 REM --------------------------------------------------
 
-REM Append a sentence explaining what I learned.
-REM The existing visitor notes remain unchanged.
+REM Add a sentence explaining what I learned.
+REM The original visitor notes will remain in the file.
 echo I learned how to create, copy, move, and rename files >> notes.txt
 
 
@@ -148,38 +153,40 @@ REM --------------------------------------------------
 REM STEP 13: END THE SCRIPT
 REM --------------------------------------------------
 
-REM Display a friendly message confirming completion.
+REM Display a message when the lab is complete.
 echo Lab 1 is complete!
 
-REM pause keeps the window open until a key is pressed.
-REM This allows the user to review the final output.
+REM pause allows me to review my results before exiting.
 pause
 
 
 REM --------------------------------------------------
-REM TROUBLESHOOTING AND PORTFOLIO NOTES
+REM TROUBLESHOOTING NOTES
 REM --------------------------------------------------
 
-REM File Location:
-REM My Desktop path uses the university OneDrive folder.
-REM The script uses this path to access the correct location.
-REM Quotation marks are needed because the path contains spaces.
+REM I had trouble finding the correct file paths.
+REM I updated my script to work from the folder where
+REM the batch file is saved.
 
-REM File Organization:
-REM My completed lab files were stored in a ZIP folder.
-REM I extracted the files and organized them inside
-REM the 01_CMD folder of my Cyber-Script-Portfolio.
+REM Some comments contained special CMD symbols that
+REM caused problems when running the script.
+REM I explained those symbols using words instead.
+
+REM I also learned that files inside a ZIP folder
+REM need to be extracted before working with them.
 
 
 REM --------------------------------------------------
 REM WHAT I LEARNED
 REM --------------------------------------------------
 
-REM I learned how to manage files and folders using CMD
-REM without relying on File Explorer.
-REM
-REM I also learned how to combine multiple commands into
-REM a batch script to automate repetitive tasks.
-REM
-REM This lab helped me understand the importance of
-REM correct file paths, command syntax, and documentation.
+REM I learned how to create, organize, and manage files
+REM using CMD instead of File Explorer.
+
+REM I also learned how a batch script allows me to run
+REM multiple commands instead of typing them one at a time.
+
+REM This lab helped me become more comfortable using CMD,
+REM understanding commands, and fixing file path errors.
+
+endlocal
