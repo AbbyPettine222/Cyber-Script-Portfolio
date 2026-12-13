@@ -96,8 +96,10 @@ mean that an account has been compromised.
 
 ## Running the Scripts
 
-The activity2.sql and investigation.sql files require
-a SQLite database containing the login_events table.
+The `activity2.sql` and `investigation.sql` scripts
+require the `security_events.db` database included
+in this folder. Open this database in SQLite before
+running the scripts.
 
 ## Use of AI Statement
 
