@@ -70,6 +70,22 @@ working in the terminal, and fixing my own errors.
 The script requires the provided auth.log file to be
 in the current working folder.
 
+## Use of AI Statement
+
+I used ChatGPT as a resource for clarification,
+troubleshooting, organizing my code comments, and
+revising my written report.
+
+For example, when I accidentally entered insert file mode
+in Nano, I asked for help returning to my script.
+
+I personally completed the lab, entered and executed
+commands, tested the script in both environments, and
+collected my screenshots.
+
+AI was used to support my understanding of the material
+and provide guidance through the assignment.
+
 To run the script:
 
     chmod +x triage_starter.sh
