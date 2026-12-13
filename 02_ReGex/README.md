@@ -31,9 +31,8 @@ For example:
 - `[abcd]` was changed to `^[abcd]` because the `^` specifies that the letters must be at the start of the line.
 - `[000$]` was changed to `000$` because `$` specifies the end of the line and should not be inside the character set.
 - `\d{3}` was changed to `[0-9][0-9][0-9]` because CMD's `findstr` uses different regular expression syntax.
-- The dog/cat search was changed to `\(dog\|cat\)` to use CMD's grouping and alternation syntax.
-- The `ha` search was changed to `\(ha\)+` to match repeated "ha" patterns.
-
+- The dog/cat search was changed to `/c:"dog" /c:"cat"` because FINDSTR does not support standard grouping and alternation.
+- The `ha` search was changed to `"ha"` because FINDSTR does not support the standard `+` quantifier.
 These changes helped the regular expressions work correctly in Windows Command Prompt.
 
 ## Use of AI Statement
