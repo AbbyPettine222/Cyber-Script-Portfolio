@@ -19,8 +19,12 @@ In this lab, I practiced using Windows Command Prompt (CMD) and created a batch 
 - Resolved file access issues by extracting files from a ZIP folder before working with them.
 
 ## What I Learned
-I learned how to manage files and folders without relying on File Explorer. I also gained a better understanding of how batch scripts automate repetitive tasks. Practicing these commands helped me become more comfortable with CMD and understand the importance of correct syntax and file paths.
-
+I learned how to create, organize, and manage files and folders
+using CMD instead of File Explorer. I also learned how a batch
+script allows me to run multiple commands at once instead of
+typing them one at a time. This lab helped me become more
+comfortable using CMD and fixing errors when my commands or
+file paths were incorrect.
 ## Use of AI Statement
 
 I used ChatGPT (OpenAI) to help navigate Visual Studio Code, 
