@@ -5,11 +5,16 @@ This lab practiced using regular expressions with Windows Command Prompt (CMD).
 
 ## What I Practiced
 
-- Using `^` to find text at the start of a line
-- Using `$` to find text at the end of a line
-- Using `[ ]` to match a set of characters
-- Using grouping and alternation
-- Using `findstr` to search text files with regular expressions
+## What I Practiced
+
+- Using `^` to find text at the beginning of a line.
+- Using `$` to find text at the end of a line.
+- Using `[abcd]` to match specific letters.
+- Using `[0-9]` to search for numbers.
+- Using `/c:` to search for different words.
+- Using `/x` to match an entire line.
+- Using `findstr` to search through text files.
+- Fixing RegEx commands that did not work in CMD.
 
 ## Commands Used
 
@@ -24,16 +29,18 @@ The batch file contains the CMD commands used during the lab.
 
 ## Notes on Commands
 
-Some commands needed to be adjusted while working in CMD because CMD has limited regular expression support.
+Some of the regular expressions did not work in CMD, so I had
+to make a few changes to my commands.
 
-For example:
+- `^[abcd]` finds lines that start with a, b, c, or d.
+- `000$` finds lines that end with three zeros.
+- `[0-9][0-9][0-9]$` finds lines that end with at least three digits.
+- `/c:"dog" /c:"cat"` searches for lines containing either dog or cat.
+- `"ha"` searches for lines containing ha.
 
-- `[abcd]` was changed to `^[abcd]` because the `^` specifies that the letters must be at the start of the line.
-- `[000$]` was changed to `000$` because `$` specifies the end of the line and should not be inside the character set.
-- `\d{3}` was changed to `[0-9][0-9][0-9]` because CMD's `findstr` uses different regular expression syntax.
-- The dog/cat search was changed to `/c:"dog" /c:"cat"` because FINDSTR does not support standard grouping and alternation.
-- The `ha` search was changed to `"ha"` because FINDSTR does not support the standard `+` quantifier.
-These changes helped the regular expressions work correctly in Windows Command Prompt.
+This helped me understand that not all scripting tools use
+regular expressions in the same way. I also learned how
+small changes to a command can affect my search results.
 
 ## Use of AI Statement
 
