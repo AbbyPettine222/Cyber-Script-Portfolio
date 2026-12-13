@@ -101,7 +101,7 @@ print(usernames)
 for user in usernames:
     print(user)
 
-    # Practice 10: Python Dictionaries
+# Practice 10: Python Dictionaries
 
 # A dictionary stores information using keys and values.
 # This dictionary contains a username and failed login attempts.
