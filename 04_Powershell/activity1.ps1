@@ -66,7 +66,8 @@ Get-Process | Where-Object {$_.CPU -gt 10} | Select-Object Processname, ID, CPU
 # -NoTypeInformation removes unnecessary type information
 # from the exported file.
 
-Get-Process | Export-Csv -Path "C:\Users\student\desktop\cyber-script-portfolio\04_Powershell\process.csv" -NoTypeInformation
+# $PSScriptRoot finds the folder where the script is saved.
+Get-Process | Export-Csv -Path "$PSScriptRoot\process.csv" -NoTypeInformation
 
 
 # --------------------------------------------------
