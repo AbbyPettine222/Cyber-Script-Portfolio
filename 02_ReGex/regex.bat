@@ -11,10 +11,10 @@ REM --------------------------------------------------
 
 REM @echo off prevents commands from displaying as they run.
 
-REM Navigate to the regex folder on the Desktop.
-REM /d allows CMD to change both the drive and directory.
-REM %USERPROFILE% identifies the current user's profile folder.
-cd /d "%USERPROFILE%\Desktop\regex"
+REM Move into the folder where the script is saved.
+REM /d allows CMD to change the drive and folder.
+REM %~dp0 finds the location of the script.
+cd /d "%~dp0"
 
 
 REM --------------------------------------------------
