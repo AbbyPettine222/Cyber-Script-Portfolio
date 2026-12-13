@@ -99,14 +99,17 @@ More evidence may be needed before reaching a conclusion.
 
 ## Running the Scripts
 
-The in-class activity requires the original Lab_Files_PS
-folder in Downloads.
+The evidence files required for these scripts are available
+in Blackboard under Module 4, In-Class Activities, in
+Lab_Files_PS.zip.
 
-The Lab 3 investigation requires the Lab3_PowerShell folder
-on the Desktop, including the evidence files and the text
+Extract and organize the files before running the scripts.
+The Lab 3 script requires the organized evidence in the
+Lab3_PowerShell folder on the Desktop, including the text
 copies of the insurance policies.
 
-The original evidence files should not be changed.
+Do not open suspicious links or run suspicious executable
+files. The original evidence should not be changed.
 
 ## Use of AI Statement
 
