@@ -107,3 +107,11 @@ on the Desktop, including the evidence files and the text
 copies of the insurance policies.
 
 The original evidence files should not be changed.
+
+## Use of AI Statement
+
+I used ChatGPT during this lab to help me understand the assignment instructions and what each question was asking me to do. I used it for help while writing my PowerShell script, especially when I faced errors or had difficulty understanding why some commands weren't working. ChatGPT assisted me in understanding commands like Get-ChildItem, Where-Object, Export-Csv, and Compare-Object, as well as how to interpret and clarify the results.
+
+I used ChatGPT to help me organize my investigation summary and clarify my explanations. It clarified the distinction between observations and hypotheses and explained why some findings required further exploration.
+
+Even though I relied on AI for help, I executed the PowerShell commands on my own, reviewed the outcomes, and navigated the lab with the files given. I went over the information and ensured my written answers matched what I discovered during the investigation.
