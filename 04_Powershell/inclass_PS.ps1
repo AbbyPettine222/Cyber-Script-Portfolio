@@ -23,7 +23,7 @@ $PSVersionTable.PSVersion
 # Question 6: Change location to Downloads
 
 # Set-Location changes the current working directory.
-Set-Location C:\Users\student\Downloads
+Set-Location "$HOME\Downloads"
 
 # Answer: I changed my location to the Downloads folder.
 
@@ -33,7 +33,7 @@ Set-Location C:\Users\student\Downloads
 # Get-ChildItem displays files and folders.
 # -Recurse searches through all subfolders.
 # -File displays only files, not folders.
-Get-ChildItem C:\Users\student\Downloads\Lab_Files_PS -Recurse -File
+Get-ChildItem "$HOME\Downloads\Lab_Files_PS" -Recurse -File
 
 # Answer: There are 12 evidence files.
 
