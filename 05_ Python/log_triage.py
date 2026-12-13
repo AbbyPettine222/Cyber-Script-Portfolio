@@ -1,5 +1,5 @@
 
-# CYGR 520 - Lab 4: Python Log Triage
+# CYGR 502 - Lab 4: Python Log Triage
 # This script checks fictional login records to find
 # accounts that may need a security review.
 
