@@ -1,14 +1,14 @@
 
 # Lab 3 - PowerShell Cybersecurity Investigation
 # Name: Abby Pettine
-# Course: CYGR 520
+# Course: CYGR 502
 
 # --------------------------------------------------
 # SETUP: Lab Folder
 # --------------------------------------------------
 
 # Set the location of the lab folder.
-$LabPath = "C:\Users\student\Desktop\Lab3_PowerShell"
+$LabPath = "$HOME\Desktop\Lab3_PowerShell"
 
 # The lab files were already extracted and organized.
 # The original evidence should not be changed.
