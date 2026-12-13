@@ -134,6 +134,14 @@ My future career goal is to work for the FBI. I believe the skills I developed i
 
 Although I still have a lot to learn, I am proud of the progress I have made throughout this semester. I feel more comfortable reading scripts, understanding commands, and working through errors than I did at the beginning of the course.
 
+## Final Portfolio Testing and Review
+
+Before submitting my portfolio, I created a separate copy of my GitHub repository to test my scripts without affecting my original work. I successfully ran my CMD, RegEx, PowerShell Activity 1, and Bash scripts. I also checked all my PowerShell scripts for syntax errors and corrected several file naming and path issues.
+
+I was unable to fully retest my SQLite, Python, and remaining PowerShell scripts because the necessary software or original lab files were unavailable in my current environment. However, I reviewed the scripts and verified their required files where possible.
+
+This process helped me understand the importance of testing, troubleshooting, and making sure scripts can work in different environments. It also showed me how much progress I have made since the beginning of this course.
+
 ## Use of AI Statement
 
 I used ChatGPT as a resource to help organize my weekly reflections, improve my wording, and explain some of the concepts I learned throughout the semester. My reflections are based on my completed labs, in-class activities, troubleshooting experiences, and personal learning experiences. I reviewed the information and made changes where needed to make sure my reflections accurately represented my work and understanding of the course.
