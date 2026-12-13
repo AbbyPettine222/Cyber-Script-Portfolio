@@ -21,3 +21,16 @@ In this lab, I practiced using Windows Command Prompt (CMD) and created a batch 
 ## What I Learned
 I learned how to manage files and folders without relying on File Explorer. I also gained a better understanding of how batch scripts automate repetitive tasks. Practicing these commands helped me become more comfortable with CMD and understand the importance of correct syntax and file paths.
 
+## Use of AI Statement
+
+I used ChatGPT (OpenAI) to help navigate Visual Studio Code, 
+break down and explain some of the CMD commands, and troubleshoot 
+errors in my batch file. I used the suggestions as guidance and 
+made changes when needed, including correcting command errors 
+and double-checking that my script matched all of the lab's 
+requirements.
+
+I tested the final script myself, reviewed the output and files 
+created, and confirmed that it ran successfully. I take 
+responsibility for the accuracy of my work after reviewing 
+the finished product.
