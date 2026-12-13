@@ -1,6 +1,6 @@
 @echo off
 
-REM CYGR 520 - Lab 1: CMD - The Campus Club Booth
+REM CYGR 502 - Lab 1: CMD - The Campus Club Booth
 REM This script uses Windows Command Prompt to create,
 REM organize, and manage files and folders.
 REM @echo off prevents commands from displaying as they run.
