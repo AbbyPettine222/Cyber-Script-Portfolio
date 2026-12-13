@@ -1,16 +1,109 @@
-Notes and scripts for Powershell Labs.
-# In-Class Activity 2: Preparing for Lab 3
+# PowerShell Activities and Lab 3
 
-## Overview
-In this activity, I practiced using PowerShell commands to prepare for Lab 3.
+## Activity 1: Basic PowerShell Commands
 
-## What I Did
+In this activity, I practiced using basic PowerShell commands,
+variables, and filters.
+
+### Commands I Used
+
+- `Write-Output` - Displays a message.
+- `Get-Date` - Shows the current date and time.
+- `$` - Is used at the beginning of a variable.
+- `Get-Process` - Shows running processes.
+- `|` - Sends results to the next command.
+- `Where-Object` - Filters results.
+- `Select-Object` - Selects specific information.
+- `Export-Csv` - Saves information into a CSV file.
+
+### What I Did
+
+- Displayed messages and the current date.
+- Stored information in variables.
+- Reviewed running processes.
+- Filtered processes based on CPU usage.
+- Saved process information into a CSV file.
+
+### What I Learned
+
+I learned how to use variables, filter information, and save
+my results so I could review them later.
+
+## In-Class Activity 2: Preparing for Lab 3
+
+In this activity, I used PowerShell to organize evidence
+files before starting my investigation.
+
+### Commands I Used
+
+- `Set-Location` - Changes the current folder.
+- `Get-Location` - Shows the current folder.
+- `New-Item` - Creates files or folders.
+- `Get-ChildItem` - Lists files and folders.
+- `Move-Item` - Moves files to another location.
+- `Test-Path` - Checks if a file or folder exists.
+- `ForEach-Object` - Repeats a command for each item.
+- `.Count` - Counts items.
+- `-Recurse` - Searches through subfolders.
+
+### What I Did
+
 - Checked my PowerShell version.
 - Created a main folder and six subfolders.
-- Organized 12 evidence files into the correct folders.
-- Used PowerShell commands to list and count files.
-- Checked that specific files were in the correct locations.
+- Organized 12 evidence files.
+- Counted the files and folders.
+- Checked that files were in the correct locations.
 - Opened a CSV file in VS Code.
 
-## What I Learned
-I learned how to use PowerShell to create folders, move files, and check where files are saved. This activity helped me get more comfortable using PowerShell commands and prepared me for Lab 3.
+### What I Learned
+
+I learned how to create folders, move files, and check
+where files are saved using PowerShell.
+
+## Lab 3: Cybersecurity Investigation
+
+In this lab, I acted as a cybersecurity investigator and
+used PowerShell to review evidence from a possible
+ransomware incident.
+
+### Commands I Used
+
+- `Get-Content` - Reads the contents of a file.
+- `Import-Csv` - Reads information from a CSV file.
+- `Compare-Object` - Finds differences between items.
+- `Sort-Object` - Sorts information.
+- `Format-Table` - Displays information in a table.
+- `Format-List` - Displays information in a list.
+- `-eq` - Means equal to.
+- `-and` - Requires both conditions to be true.
+- `-or` - Requires at least one condition to be true.
+
+### What I Did
+
+- Searched for recently modified files.
+- Saved my results into a CSV file.
+- Reviewed a suspicious URL without opening it.
+- Examined temporary files.
+- Compared two insurance policy files.
+- Reviewed network connections.
+- Created a timeline of file activity.
+
+### What I Learned
+
+I learned how PowerShell can help investigators search
+through evidence and look for unusual activity.
+
+I also learned that suspicious files and network connections
+do not automatically prove that a cyberattack occurred.
+More evidence may be needed before reaching a conclusion.
+
+## Running the Scripts
+
+The in-class activity requires the original Lab_Files_PS
+folder in Downloads.
+
+The Lab 3 investigation requires the Lab3_PowerShell folder
+on the Desktop, including the evidence files and the text
+copies of the insurance policies.
+
+The original evidence files should not be changed.
