@@ -35,3 +35,11 @@ For example:
 - The `ha` search was changed to `\(ha\)+` to match repeated "ha" patterns.
 
 These changes helped the regular expressions work correctly in Windows Command Prompt.
+
+## Use of AI Statement
+
+I used ChatGPT as an extra resource while finishing Lab 2. I mainly used it to simplify instructions, resolve errors, and explain steps when I faced challenges.
+
+For the RegEx part, ChatGPT assisted me in understanding patterns and spotting potential errors. For the SQLite part, I used ChatGPT to fix commands that weren't working, clarify steps like finding the right folder in Command Prompt to run my SQL script, and review my findings.
+
+I executed the tasks, ran the commands, and looked at the results myself. ChatGPT was used to help troubleshoot, clarify, and verify my work.
