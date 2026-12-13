@@ -71,9 +71,7 @@ REM Search for lines containing either dog or cat.
 REM Multiple search strings act as alternatives.
 findstr /r /c:"dog" /c:"cat" jokes.txt
 
-REM Search for one or more occurrences of ha.
-REM The first ha is required.
-REM The remaining characters allow additional repetitions.
+REM Search for lines containing at least one occurrence of ha.
 REM FINDSTR does not support the standard + quantifier.
 findstr /r "ha" jokes.txt
 
